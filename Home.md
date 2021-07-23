@@ -28,7 +28,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 > * In [Profiles & Overlays](Plugin_Profiles_and_Overlays) you can configure your windowed overlay or copy the Url to use in your Browser or Streaming-Software (OBS, Streamlabs OBS, XSplit, etc)
 > * For more detailed description per feature see [Features & Widgets](#features-and-widgets)
 
-## Free vs Advanced version
+## Free vs. Advanced version
 > The Free Version
 > * is limited by one profile
 > * has no Fuel Calculator
