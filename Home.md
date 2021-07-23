@@ -1,13 +1,18 @@
+![](https://simhub.overtheclock.de/app_icon.png)  
 Welcome to the OverTheClock SimHub Plugin documentation!
 
-## General
-The SimHub plugin provides an alternative Web- and Windowed-Overlay.
+***
 
 ## Found an Bug? - has an Question? - Or an feature request?
 **PLEASE READ TO AVOID DOUBLE REQUESTS! Thanks in advance!** 
 > * Before report anything please [search first in existing Issues](https://github.com/hieblmedia/SimHub_OverTheClock/issues).
-> * Then take a look to the [FAQ](FAQ) page.
-> * And at least open the [Roadmap](Roadmap) if you have an feature request.
+> * Then take a look to the [FAQ](FAQ) page - before asking.
+> * And at least open the [Roadmap](Roadmap) if you have an feature request - before asking.
+
+***
+
+## General
+The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 
 ## Installation
 > 1. Download and Install SimHub from https://www.simhubdash.com/
@@ -53,3 +58,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 > * [Info Data (Local-Time, Sim-Time, ...)](Widget_Info_Data)
 > * [Custom Url (iframe) ](Widget_Custom_URL)
 > * and more soon. See [Roadmap](Roadmap)
+
+## Screenshots
+![](https://user-images.githubusercontent.com/183510/126792308-a3f5517b-2b0e-4982-9895-311719777116.png)
+![](https://user-images.githubusercontent.com/183510/126794028-609d5ada-54a9-44f8-abf9-25633e3dd998.jpg)
