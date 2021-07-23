@@ -32,15 +32,24 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 > 
 > All other features are fully available. Maybe this can change in future.
 
-
-
-
 ## Features & Widgets:
 ### Plugin
-* [Profiles & Overlays](Plugin/Profiles_and_Overlays)
-* [Car Classes](Plugin/Car_Classes)
-* [Settings](Plugin/Settings)
-* [License & Updates](Plugin/License_and_Updates)
+> * [Profiles & Overlays](Plugin/Profiles_and_Overlays)
+> * [Car Classes](Plugin/Car_Classes)
+> * [Settings](Plugin/Settings)
+> * [License & Updates](Plugin/License_and_Updates)
 
-### Web Overlay
- * Overlay Settings: Open a profile in Browser or Window Mode and click on right middle screen the [Settings Button](https://prnt.sc/1es31yj) _(move your mouse to make it visible)_.
+### Web Hud (Overlay)
+>  * **Overlay Settings:** Open a profile in Browser or Window Mode and click on right middle screen the [Settings Button](https://prnt.sc/1es31yj) _(move your mouse to make it visible)_.
+> * [Leaderboard / Standings](WebHud/Leaderboard_and_Standings)
+> * [Relative (Ahead/Behind)](WebHud/Relative_Ahead_Behind)
+> * [Session(s)-Info](WebHud/Sessions_Info)
+> * [Track-Map](WebHud/Track_Map)
+> * [Radar](WebHud/Radar)
+> * [Fuel Calculator (Experimental)](WebHud/Fuel_Calculator)
+> * [Input Meter](WebHud/Input_Meter)
+> * [Setup Hider/Cover (IRacing)](WebHud/Setup_Hider_Cover)
+> * [Chat (Twitch)](WebHud/Chat)
+> * [Info Data (Local-Time, Sim-Time, ...)](WebHud/Info_Data)
+> * [Custom Url (iframe) ](WebHud/Custom_URL)
+> * and more soon. See [Roadmap](Roadmap)
