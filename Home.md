@@ -20,7 +20,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 
 ## How to use
 > * You can find the Plugin and Settings in Simhub on `Additional Plugins -> OverTheClock` (see: [Screenshot](https://user-images.githubusercontent.com/183510/126783644-20fb517e-87fc-4023-96d5-ecb92506de78.png))
-> * In [Profiles & Overlays](Plugin/Profiles_and_Overlays) you can configure your windowed overlay or copy the Url to use in your Browser or Streaming-Software (OBS, Streamlabs OBS, XSplit, etc)
+> * In [Profiles & Overlays](Plugin_Profiles_and_Overlays) you can configure your windowed overlay or copy the Url to use in your Browser or Streaming-Software (OBS, Streamlabs OBS, XSplit, etc)
 > * For more detailed description per feature see [Features & Widgets](#features-and-widgets)
 
 ## Free vs Advanced version
@@ -34,22 +34,22 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 
 ## Features & Widgets:
 ### Plugin
-> * [Profiles & Overlays](Plugin/Profiles_and_Overlays)
-> * [Car Classes](Plugin/Car_Classes)
-> * [Settings](Plugin/Settings)
-> * [License & Updates](Plugin/License_and_Updates)
+> * [Profiles & Overlays](Plugin_Profiles_and_Overlays)
+> * [Car Classes](Plugin_Car_Classes)
+> * [Settings](Plugin_Settings)
+> * [License & Updates](Plugin_License_and_Updates)
 
 ### Web Hud (Overlay)
 >  * **Overlay Settings:** Open a profile in Browser or Window Mode and click on right middle screen the [Settings Button](https://prnt.sc/1es31yj) _(move your mouse to make it visible)_.
-> * [Leaderboard / Standings](WebHud/Leaderboard_and_Standings)
-> * [Relative (Ahead/Behind)](WebHud/Relative_Ahead_Behind)
-> * [Session(s)-Info](WebHud/Sessions_Info)
-> * [Track-Map](WebHud/Track_Map)
-> * [Radar](WebHud/Radar)
-> * [Fuel Calculator (Experimental)](WebHud/Fuel_Calculator)
-> * [Input Meter](WebHud/Input_Meter)
-> * [Setup Hider/Cover (IRacing)](WebHud/Setup_Hider_Cover)
-> * [Chat (Twitch)](WebHud/Chat)
-> * [Info Data (Local-Time, Sim-Time, ...)](WebHud/Info_Data)
-> * [Custom Url (iframe) ](WebHud/Custom_URL)
+> * [Leaderboard / Standings](Widget_Leaderboard_and_Standings)
+> * [Relative (Ahead/Behind)](Widget_Relative_Ahead_Behind)
+> * [Session(s)-Info](Widget_Sessions_Info)
+> * [Track-Map](Widget_Track_Map)
+> * [Radar](Widget_Radar)
+> * [Fuel Calculator (Experimental)](Widget_Fuel_Calculator)
+> * [Input Meter](Widget_Input_Meter)
+> * [Setup Hider/Cover (IRacing)](Widget_Setup_Hider_Cover)
+> * [Chat (Twitch)](Widget_Chat)
+> * [Info Data (Local-Time, Sim-Time, ...)](Widget_Info_Data)
+> * [Custom Url (iframe) ](Widget_Custom_URL)
 > * and more soon. See [Roadmap](Roadmap)
