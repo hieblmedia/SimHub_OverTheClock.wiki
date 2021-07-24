@@ -45,6 +45,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 > * [Car Classes](Plugin_Car_Classes)
 > * [Settings](Plugin_Settings)
 > * [License & Updates](Plugin_License_and_Updates)
+> * [Extended Dash Studio Elements](Plugin_Extended_DashStudio_Elements)
 
 ### Web Hud (Overlay)
 >  * **Overlay Settings:** Open a profile in Browser or Window Mode and click on right middle screen the [Settings Button](https://prnt.sc/1es31yj) _(move your mouse to make it visible)_.
