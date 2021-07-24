@@ -27,3 +27,9 @@ The target is to use less programs as possible. [Get started](https://github.com
 > http://`localhost`:8888/OverTheClock/overlay/…. must be changed in in http://`192.168.2.654`:8888/OverTheClock/overlay/…\
 > \
 > _If it does not work, maybe you have to check your Firewall Settings and open the port 8888 to get it work._
+
+### ★ How to get an Advanced License
+Go into the the SimHub Plugin settings and click on "Get License".\
+You can also Renew/Re-Validate your active license here.
+  
+![](https://user-images.githubusercontent.com/183510/126873328-5ac38bc9-ef58-4346-a512-bcbad4b6a14d.png)
