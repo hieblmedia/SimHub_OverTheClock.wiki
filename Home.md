@@ -49,17 +49,17 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 
 ### Web Hud (Overlay)
 >  * **Overlay Settings:** Open a profile in Browser or Window Mode and click on right middle screen the [Settings Button](https://prnt.sc/1es31yj) _(move your mouse to make it visible)_.
-> * [Leaderboard / Standings](Widget_Leaderboard_and_Standings)
-> * [Relative (Ahead/Behind)](Widget_Relative_Ahead_Behind)
-> * [Session(s)-Info](Widget_Sessions_Info)
-> * [Track-Map](Widget_Track_Map)
-> * [Radar](Widget_Radar)
-> * [Fuel Calculator (Experimental)](Widget_Fuel_Calculator)
-> * [Input Meter](Widget_Input_Meter)
-> * [Setup Hider/Cover (IRacing)](Widget_Setup_Hider_Cover)
+> * [Leaderboard / Standings](./Widget:-Leaderboard-Standings)
+> * [Relative (Ahead/Behind)](./Widget:-Relative-(Ahead-Behind))
+> * [Session(s)-Info](./Widget:-Sessions-Info)
+> * [Track-Map](./Widget:-Track-Map)
+> * [Radar/Spotter](./Widget:-Radar-Spotter)
+> * [Fuel Calculator (Experimental)](./Widget:-Fuel-Calculator)
+> * [Input Meter](./Widget:-Input-Meter)
+> * [Setup Hider/Cover (IRacing)](./Widget:-Setup-Hider-Cover)
 > * [Chat (Twitch)](./Widget:-Chat)
-> * [Info Data (Local-Time, Sim-Time, ...)](Widget_Info_Data)
-> * [Custom Url (iframe) ](Widget_Custom_URL)
+> * [Info Data (Local-Time, Sim-Time, ...)](./Widget:-Info-Data)
+> * [Custom Url (iframe) ](./Widget:-Custom-URL-(iframe))
 > * and more soon. See [Roadmap](Roadmap)
 
 ## Screenshots
