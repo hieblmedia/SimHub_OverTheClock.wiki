@@ -28,7 +28,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 ## How to use
 > * You can find the Plugin and Settings in Simhub on `Additional Plugins -> OverTheClock` (see: [Screenshot](https://user-images.githubusercontent.com/183510/126783644-20fb517e-87fc-4023-96d5-ecb92506de78.png))
 > * In [Profiles & Overlays](Plugin_Profiles_and_Overlays) you can configure your windowed overlay or copy the Url to use in your Browser or Streaming-Software (OBS, Streamlabs OBS, XSplit, etc)
-> * For more detailed description per feature see [Features & Widgets](#features-and-widgets)
+> * For more detailed description per feature see [Features & Widgets](#features--widgets)
 
 ## Free vs. Advanced version
 > The Free Version
