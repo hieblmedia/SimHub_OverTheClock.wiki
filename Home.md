@@ -57,7 +57,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 > * [Fuel Calculator (Experimental)](Widget_Fuel_Calculator)
 > * [Input Meter](Widget_Input_Meter)
 > * [Setup Hider/Cover (IRacing)](Widget_Setup_Hider_Cover)
-> * [Chat (Twitch)](Widget_Chat)
+> * [Chat (Twitch)](./Widget:-Chat)
 > * [Info Data (Local-Time, Sim-Time, ...)](Widget_Info_Data)
 > * [Custom Url (iframe) ](Widget_Custom_URL)
 > * and more soon. See [Roadmap](Roadmap)
