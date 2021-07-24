@@ -18,6 +18,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 ## Installation
 > 1. Download and Install SimHub from https://www.simhubdash.com/
 > 2. Download and Install the OverTheClock Plugin from _(download not yet public cause closed beta)_
+> 3. First time after opening SimHub you will be asked to actiave the OverTheClock Plugin. Click yes.
 
 ## Game/Sim Support
 * The target is to have "one" Software for nearly everything.
