@@ -7,7 +7,7 @@ Welcome to the OverTheClock SimHub Plugin documentation!
 **PLEASE READ TO AVOID DOUBLE REQUESTS! Thanks in advance!** 
 > * Before report anything please [search first in existing Issues](https://github.com/hieblmedia/SimHub_OverTheClock/issues).
 > * Then take a look to the [FAQ](FAQ) page - before asking.
-> * And at least open the [Roadmap](Roadmap) if you have an feature request - before asking.
+> * And take a look in the [Roadmap](Roadmap) if you have an feature request - before asking.
 > * No answer found? Then [create an new Issue](https://github.com/hieblmedia/SimHub_OverTheClock/issues).
 
 ***
