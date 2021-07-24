@@ -16,7 +16,7 @@ The target is to use less programs as possible. [Get started](https://github.com
 > * Toggle Edit Mode: `AltGr+O` or `Strg+Alt+O`
 > * Show/Hide Settings: `AltGr+S` or `Strg+Alt+S`
 > * Reload the Window Overlay: `AltGr+R` or `Strg+Alt+R`
-> * And you can force the Setup Cover by define an key in SimHub Controls - see [Widget: Setup Cover](Widget:-Setup-Hider-Cover)
+> * And you can force the Setup Cover by define an key in SimHub Controls - see [Widget: Setup Cover](../Widget:-Setup-Hider-Cover)
 
 ### ★ It it possible to include other external overlays, widgets, chat, web-pages etc.?
 > Yes. It just must be accessible by an URL. See [Custom Url (iframe)](Widget_Custom_URL)
