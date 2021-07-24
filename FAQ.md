@@ -1,6 +1,6 @@
 ### ★ Is SimHub required?
 Yes. It's an SimHub Plugin to provide basic data. Many already use SimHub for some kind of hardware.\
-The target is to use less programs as possible.
+The target is to use less programs as possible. [Get started](https://github.com/hieblmedia/SimHub_OverTheClock/wiki).
 
 ### ★ Cars disapear in iRacing. How can i fix it?
 > You have to set `maxCars to 63` or more and set your internet connection to the highest value in your iRacing Account page ([see Screenshot](https://user-images.githubusercontent.com/183510/126860142-355d85df-56f8-4a65-a34c-e7ccb353572a.png)).\
