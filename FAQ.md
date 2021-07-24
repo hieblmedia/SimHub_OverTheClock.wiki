@@ -1,10 +1,29 @@
+### ★ Is SimHub required?
+Yes. It's an SimHub Plugin to provide basic data. Many already use SimHub for some kind of hardware.\
+The target is to use less programs as possible.
+
 ### ★ Cars disapear in iRacing. How can i fix it?
-> You have to set **maxCars to 63** or more and set your internet connection to the highest value in your iRacing Account settings page ([see Screenshot](https://user-images.githubusercontent.com/183510/126860142-355d85df-56f8-4a65-a34c-e7ccb353572a.png)).\
+> You have to set `maxCars to 63` or more and set your internet connection to the highest value in your iRacing Account page ([see Screenshot](https://user-images.githubusercontent.com/183510/126860142-355d85df-56f8-4a65-a34c-e7ccb353572a.png)).\
 > You can read more about this topic in the [iRacing Support page](https://support.iracing.com/support/solutions/articles/31000149355-connection-type-max-cars).
-
-
 
 ### ★ Does it work in Fullscreen Mode?
 > Yes and no. Some Games/Sims have an In-Game Browser to inject the overlay directly.\
 > Known are:
 > * **RaceRoom:** Add “-webdev -webHudUrl=http://the-overlay-url” to the game launch arguments
+
+### ★ There are some Hot-Keys?
+> * Show/Hide the Window Overlay: `AltGr+H` or `Strg+Alt+H`
+> * Toggle Edit Mode: `AltGr+O` or `Strg+Alt+O`
+> * Show/Hide Settings: `AltGr+S` or `Strg+Alt+S`
+> * Reload the Window Overlay: `AltGr+R` or `Strg+Alt+R`
+> * And you can force the Setup Cover by define an key in SimHub Controls - see [Setup Hider/Cover](Widget_Setup_Hider_Cover)
+
+### ★ It it possible to include other external overlays, widgets, chat, web-pages etc.?
+> Yes. It just must be accessible by an URL. See [Custom Url (iframe)](Widget_Custom_URL)
+
+### ★ Can i use the overlays with an Tablet/Smartphone?
+> Yes. You just have to replace localhost to your computers IP adress.\
+> For example:\
+> http://`localhost`:8888/OverTheClock/overlay/…. must be changed in in http://`192.168.2.654`:8888/OverTheClock/overlay/…\
+> \
+> _If it does not work, maybe you have to check your Firewall Settings and open the port 8888 to get it work._
