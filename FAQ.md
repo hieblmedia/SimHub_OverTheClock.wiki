@@ -33,3 +33,6 @@ Go into the the SimHub Plugin settings and click on "Get License".\
 You can also Renew/Re-Validate your active license here.
   
 ![](https://user-images.githubusercontent.com/183510/126873328-5ac38bc9-ef58-4346-a512-bcbad4b6a14d.png)
+  
+After click you will be redirected to the License Page and will be synchronised with the Plugin.
+![](https://user-images.githubusercontent.com/183510/126873485-aff7706e-48e4-4ce5-be8a-2050e9280a12.png)
