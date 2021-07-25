@@ -1,4 +1,4 @@
-# Latest Closed Beta Changelog:
+# Latest Closed Beta Changelog (german only):
 
 Ich empfehle die Profile zurückzusetzen damit neue Standardeinstellungen greifen. Ist aber kein muss.
 
