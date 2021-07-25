@@ -43,7 +43,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 ### Plugin
 > * [Profiles & Overlays](./Profiles-&-Overlays)
 > * [Car Classes](./Car-Classes)
-> * [Settings](./Plugin-Settings)
+> * [Settings](./Plugin-Settings) (Here you can enable extra features like TradingPaints)
 > * [License & Updates](./License-&-Updates)
 > * [Extended Dash Studio Elements](./Extended-Dash-Studio-Elements)
 
