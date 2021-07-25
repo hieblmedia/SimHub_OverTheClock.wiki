@@ -18,7 +18,7 @@ The target is to use less programs as possible. [Get started](https://github.com
 > * Reload the Window Overlay: `AltGr+R` or `Strg+Alt+R`
 > * And you can force the Setup Cover by define an key in SimHub Controls - see [Widget: Setup Cover](../wiki/Widget:-Setup-Hider-Cover)
 
-### ★ It it possible to include other external overlays, widgets, chat, web-pages etc.?
+### ★ It it possible to include other external DashBoards, Widgets, Chat, WebPages?
 > Yes. It just must be accessible by an URL. See [Custom Url (iframe)](Widget_Custom_URL)
 
 ### ★ Can i use the overlays with an Tablet/Smartphone?
