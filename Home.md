@@ -27,7 +27,7 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 
 ## How to use
 > * You can find the Plugin and Settings in Simhub on `Additional Plugins -> OverTheClock` (see: [Screenshot](https://user-images.githubusercontent.com/183510/126783644-20fb517e-87fc-4023-96d5-ecb92506de78.png))
-> * In [Profiles & Overlays](Plugin_Profiles_and_Overlays) you can configure your windowed overlay or copy the Url to use in your Browser or Streaming-Software (OBS, Streamlabs OBS, XSplit, etc)
+> * In [Profiles & Overlays](./Profiles-&-Overlays) you can configure your windowed overlay or copy the Url to use in your Browser or Streaming-Software (OBS, Streamlabs OBS, XSplit, etc)
 > * For more detailed description per feature see [Features & Widgets](#features--widgets)
 
 ## Free vs. Advanced version
@@ -41,11 +41,11 @@ The SimHub plugin provides an alternative Web- and Windowed-Overlay.
 
 ## Features & Widgets:
 ### Plugin
-> * [Profiles & Overlays](Plugin_Profiles_and_Overlays)
-> * [Car Classes](Plugin_Car_Classes)
-> * [Settings](Plugin_Settings)
-> * [License & Updates](Plugin_License_and_Updates)
-> * [Extended Dash Studio Elements](Plugin_Extended_DashStudio_Elements)
+> * [Profiles & Overlays](./Profiles-&-Overlays)
+> * [Car Classes](./Car-Classes)
+> * [Settings](./Plugin-Settings)
+> * [License & Updates](./License-&-Updates)
+> * [Extended Dash Studio Elements](./Extended-Dash-Studio-Elements)
 
 ### Web Hud (Overlay)
 >  * **Overlay Settings:** Open a profile in Browser or Window Mode and click on right middle screen the [Settings Button](https://prnt.sc/1es31yj) _(move your mouse to make it visible)_.
