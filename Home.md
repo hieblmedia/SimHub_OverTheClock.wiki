@@ -3,7 +3,7 @@ Welcome to the OverTheClock SimHub Plugin documentation!
 
 ***
 
-## Found an Bug? - has an Question? - Or an feature request?
+## Found a Bug? - have an Question? - Or an feature request?
 **PLEASE READ TO AVOID DOUBLE REQUESTS! Thanks in advance!** 
 > * Before report anything please [search first in existing Issues](https://github.com/hieblmedia/SimHub_OverTheClock/issues).
 > * Then take a look to the [FAQ](FAQ) page - before asking.
