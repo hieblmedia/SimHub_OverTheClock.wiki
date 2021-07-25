@@ -1,4 +1,4 @@
-Da ein paar wegen aktuelle selbstkosten gefragt haben:  
+Da immer wieder paar wegen aktuelle Selbstkosten fragen:  
 Viel Nerven, Zeit und schrei mi ned so o.
 
 
