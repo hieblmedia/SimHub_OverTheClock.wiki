@@ -1,4 +1,4 @@
-**Note:  **
+**Note:**  
 Not every Game/Sim does provide exact positon data.   
 iRacing for example only has a left/right value to indicate if a car is sideby.  
   
