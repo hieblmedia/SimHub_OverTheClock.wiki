@@ -6,17 +6,23 @@ The target is to use less programs as possible. [Get started](https://github.com
 > You have to set `maxCars to 63` or more and set your internet connection to the highest value in your iRacing Account page ([see Screenshot](https://user-images.githubusercontent.com/183510/126860142-355d85df-56f8-4a65-a34c-e7ccb353572a.png)).\
 > You can read more about this topic in the [iRacing Support page](https://support.iracing.com/support/solutions/articles/31000149355-connection-type-max-cars).
 
-### ★ Does it work in Fullscreen Mode?
-> Yes and no. Some Games/Sims have an In-Game Browser to inject the overlay directly.\
-> Known are:
-> * **RaceRoom:** Add “-webdev -webHudUrl=http://the-overlay-url” to the game launch arguments
-
 ### ★ There are some Hot-Keys?
 > * Show/Hide the Window Overlay: `AltGr+H` or `Strg+Alt+H`
 > * Toggle Edit Mode: `AltGr+O` or `Strg+Alt+O`
 > * Show/Hide Settings: `AltGr+S` or `Strg+Alt+S`
 > * Reload the Window Overlay: `AltGr+R` or `Strg+Alt+R`
 > * And you can force the Setup Cover by define an key in SimHub Controls - see [Widget: Setup Cover](./Widget:-Setup-Hider-Cover)
+
+### ★ Does it work in Fullscreen Mode?
+> Yes and no. Some Games/Sims have an In-Game Browser to inject the overlay directly.\
+> Known are:
+> * **RaceRoom:** Add “-webdev -webHudUrl=http://the-overlay-url” to the game launch arguments
+
+### ★ Does the overlay support VR?
+> **Unfortunately not native currently.**
+> But you use the [OVR Toolkit](https://store.steampowered.com/app/1068820/OVR_Toolkit/) avaialble on Steam. Maybe it supports your VR Headset.  
+> **In RaceRoom** you can use the webHud feature: Add “-webdev -webHudUrl=http://the-overlay-url” to the game launch arguments.  
+> _If anybody(you) has the knowlegde to provide good native VR support you can contact me._
 
 ### ★ It it possible to include other external DashBoards, Widgets, Chat, WebPages?
 > Yes. It just must be accessible by an URL. See [Custom Url (iframe)](./Widget:-Custom-URL-(iframe))
