@@ -20,7 +20,7 @@ The target is to use less programs as possible. [Get started](https://github.com
 
 ### ★ Does the overlay support VR?
 > **Unfortunately not native currently.**
-> But you use the [OVR Toolkit](https://store.steampowered.com/app/1068820/OVR_Toolkit/) avaialble on Steam. Maybe it supports your VR Headset.  
+> But you can use the [OVR Toolkit](https://store.steampowered.com/app/1068820/OVR_Toolkit/) avaialble on Steam. Maybe it supports your VR Headset.  
 > **In RaceRoom** you can use the webHud feature: Add “-webdev -webHudUrl=http://the-overlay-url” to the game launch arguments.  
 > _If anybody(you) has the knowlegde to provide good native VR support you can contact me._
 
