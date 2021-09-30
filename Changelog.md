@@ -34,3 +34,32 @@ The focus can be more on all the details now and get into of all the feedback I 
 - New Website (not live yet) with Shop and all the shitty law things is in work :D
 - Built an API server (https://data.simhub.overtheclock.com/) - so you don't have to enter your iRacing login data for example anymore for various extra data. Maybe more useful stuff is possible with this service later.
 ~~~~~~~~~~~~~
+
+InputMeter:
+==============================
+- Changed default speed of history chart
+- Added options to adjust the
+   - Chart History Speed
+   - Input Value Style (default top),
+   - Input Value Text Size
+   - Show RPM value (default off).
+- Vertical Style shows the value with 2 decimals. The other styles showing values with 2 digits only to keep in place.
+  <1% shows decimals only to check pedals flickering to adjust your deadzone, 100% shows an arrow up.
+
+Leaderboard/Relative:
+==============================
+- Some Delta/Gap fixes
+- Reduced the update rate for gap/delta calculations. So it looks more calm :D
+- Changed Gap column label in relative settings to prevent misunderstandings.
+
+TrackMap/Relative
+==============================
+- Freezing opponents should be removed correctly now (also on group change in practice servers)
+
+
+=============================
+AFTER UPDATE, PLEASE CHECK: !!
+=============================
+ - Check your license in the plugin settings. If it's wrong click the re-validate/get license button to sync
+ - IRacing login is replaced with iRacing CustomerID. Just start iRacing once as driver to auto-fill or put your iRacing CustomerID manually here (see: https://prnt.sc/1u28m10)
+=============================
